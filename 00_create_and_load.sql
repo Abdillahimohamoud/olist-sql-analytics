@@ -1,5 +1,5 @@
 -- =====================================================================
--- 00_create_and_load.sql  -  create the schema and load the 7 Olist tables
+-- sql/  -  create the schema and load the 7 Olist tables
 --
 -- The data is NOT in this repository. Download it from Kaggle:
 --   https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
